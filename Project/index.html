@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LMS Website</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">LMS</div>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#contact">Contact</a>
+        <button onclick="openModal()">Login</button>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Learning Management System</h1>
+    <p>Learn Anytime, Anywhere</p>
+    <button>Explore Courses</button>
+</section>
+
+<section id="courses" class="courses">
+    <h2>Popular Courses</h2>
+    <div class="course-container">
+        <div class="course-card">
+            <h3>Web Development</h3>
+            <p>HTML, CSS, JavaScript</p>
+            <button>Enroll</button>
+        </div>
+        <div class="course-card">
+            <h3>Python Programming</h3>
+            <p>Beginner to Advanced</p>
+            <button>Enroll</button>
+        </div>
+        <div class="course-card">
+            <h3>Data Science</h3>
+            <p>Analytics & ML</p>
+            <button>Enroll</button>
+        </div>
+    </div>
+</section>
+
+<section id="dashboard" class="dashboard">
+    <h2>Student Dashboard</h2>
+    <div class="dashboard-grid">
+        <div class="card">Tracking Learning</div>
+        <div class="card">Student Assessment</div>
+        <div class="card">Communication</div>
+        <div class="card">Reports</div>
+        <div class="card">Content Delivery</div>
+        <div class="card">Payment Gateway</div>
+    </div>
+</section>
+
+<section class="progress">
+    <h2>Learning Progress</h2>
+    <div class="progress-bar">
+        <div class="progress-fill" style="width:70%">70%</div>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <form>
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your Email">
+        <textarea placeholder="Message"></textarea>
+        <button>Send</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 LMS Template | Designed for BTech Project</p>
+</footer>
+
+<!-- Login Modal -->
+<div id="loginModal" class="modal">
+    <div class="modal-content">
+        <span onclick="closeModal()" class="close">&times;</span>
+        <h2>Login</h2>
+        <input type="text" placeholder="Username">
+        <input type="password" placeholder="Password">
+        <button>Login</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
